@@ -1,0 +1,45 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Node
+node_modules/
+dist/
+build/
+.npm/
+
+# Datasets & Models
+Datasets/
+Models/*.onnx
+Models/*.pth
+Models/*.pkl
+Models/*.pt
+Models/*.h5
+*.mp4
+*.mkv
+*.avi
+*.npy
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# IDE
+.vscode/
+.idea/
+.gemini/
+scratch/
